@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title3 desc3">
+  <title id="title3">Template 3 Preview</title>
+  <desc id="desc3">Dark portfolio preview with cyan accent.</desc>
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#081124"/>
+      <stop offset="70%" stop-color="#12284f"/>
+      <stop offset="100%" stop-color="#081226"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg3)"/>
+  <rect x="0" y="0" width="1600" height="110" fill="#0a0c12"/>
+  <text x="82" y="66" fill="#13bcdc" font-family="Georgia, serif" font-size="56" font-weight="700">Portfolio</text>
+  <text x="620" y="66" fill="#13bcdc" font-family="Georgia, serif" font-size="42" font-weight="700">Home</text>
+  <text x="730" y="66" fill="#a9aeb9" font-family="Georgia, serif" font-size="42" font-weight="700">About</text>
+  <text x="860" y="66" fill="#a9aeb9" font-family="Georgia, serif" font-size="42" font-weight="700">Certificates</text>
+  <text x="1070" y="66" fill="#a9aeb9" font-family="Georgia, serif" font-size="42" font-weight="700">Projects</text>
+  <text x="1250" y="66" fill="#a9aeb9" font-family="Georgia, serif" font-size="42" font-weight="700">Contact</text>
+
+  <text x="62" y="325" fill="#13bcdc" font-family="Georgia, serif" font-size="48" font-weight="700">I'M</text>
+  <text x="62" y="460" fill="#f3f5fb" font-family="Georgia, serif" font-size="98" font-weight="700">Your Name</text>
+  <text x="62" y="565" fill="#13bcdc" font-family="Georgia, serif" font-size="72" font-weight="700">Your Role</text>
+  <text x="62" y="660" fill="#d4d8e3" font-family="Georgia, serif" font-size="52" font-weight="500">Professional web designer and developer</text>
+
+  <rect x="62" y="712" rx="14" ry="14" width="252" height="78" fill="#13bcdc"/>
+  <text x="112" y="764" fill="#05070d" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="700">Get Started</text>
+
+  <rect x="330" y="712" rx="14" ry="14" width="252" height="78" fill="none" stroke="#13bcdc" stroke-width="3"/>
+  <text x="394" y="764" fill="#13bcdc" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="700">Learn More</text>
+
+  <rect x="860" y="290" rx="24" ry="24" width="430" height="520" fill="#3b3b3f" stroke="#13bcdc" stroke-width="6"/>
+  <text x="970" y="575" fill="#707278" font-family="Georgia, serif" font-size="82" font-weight="600">Profile</text>
+</svg>
