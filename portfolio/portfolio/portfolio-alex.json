@@ -1,0 +1,99 @@
+{
+  "userId": "69a311c6d362eb1ab13cd06c",
+  "templateId": "template3",
+  "content": {
+    "personalInfo": {
+      "fullName": "Alex Martinez",
+      "role": "UX/UI Designer & Creative Technologist",
+      "about": "Passionate about creating intuitive digital experiences that blend aesthetics with functionality. Five years designing enterprise products and digital campaigns for global brands.",
+      "email": "alex@example.com",
+      "phone": "+1 (555) 123-4567"
+    },
+    "skills": [
+      "Figma",
+      "UI/UX Design",
+      "Prototyping",
+      "User Research",
+      "Design Systems",
+      "Illustration",
+      "Brand Strategy",
+      "Web Design"
+    ],
+    "education": [
+      {
+        "degree": "M.A. Graphic Design",
+        "school": "Rhode Island School of Design (RISD)",
+        "year": "2019"
+      },
+      {
+        "degree": "B.A. Digital Media",
+        "school": "Carnegie Mellon University",
+        "year": "2017"
+      }
+    ],
+    "projects": [
+      {
+        "title": "Healthcare Platform Redesign",
+        "description": "Led complete UX overhaul for telemedicine platform. Improved user satisfaction by 45% through user-centered research and iterative design. Coordinated with product, engineering, and stakeholders.",
+        "link": "https://portfolio.example.com/healthcare"
+      },
+      {
+        "title": "Mobile Banking App Design",
+        "description": "Designed intuitive financial app serving 500k+ users. Created comprehensive design system, conducted usability testing, and developed interactive prototypes in Figma.",
+        "link": "https://portfolio.example.com/banking"
+      },
+      {
+        "title": "Brand Identity System",
+        "description": "Developed complete visual identity for SaaS startup including logo, color palette, typography guidelines, and marketing collateral.",
+        "link": "https://portfolio.example.com/branding"
+      },
+      {
+        "title": "Interactive Data Visualization",
+        "description": "Created responsive data dashboard with advanced filtering and real-time analytics. Used modern design patterns and accessibility best practices.",
+        "link": "https://portfolio.example.com/data-viz"
+      }
+    ],
+    "certificates": [
+      {
+        "name": "Google UX Design Professional",
+        "issuer": "Google & Coursera",
+        "certificateLink": "https://coursera.org/verify/professional-cert/google-ux",
+        "mediaUrl": ""
+      },
+      {
+        "name": "Certified Interaction Design Specialist",
+        "issuer": "IXDA",
+        "certificateLink": "https://ixda.org/verify/interaction-design",
+        "mediaUrl": ""
+      },
+      {
+        "name": "Design Thinking Practitioner",
+        "issuer": "Stanford d.school",
+        "certificateLink": "https://dschool.stanford.edu/verify/design-thinking",
+        "mediaUrl": ""
+      }
+    ],
+    "socialLinks": [
+      {
+        "label": "Portfolio",
+        "url": "https://alexmartinez.design"
+      },
+      {
+        "label": "Dribbble",
+        "url": "https://dribbble.com"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://linkedin.com"
+      },
+      {
+        "label": "Twitter",
+        "url": "https://twitter.com"
+      }
+    ],
+    "theme": {
+      "color": "#ec4899",
+      "fontFamily": "Outfit"
+    }
+  }
+}
